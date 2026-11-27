@@ -2,3 +2,6 @@
 <html><head><title>My Cloud Lab</title></head>
 <body><h1>Hello from the cloud!</h1>
 <p>Name: EUNICE A.LALICON &nbsp; Block: 3</p>
+<p>This page is hosted by a platform that I did not have to build or maintain.</p>
+</body></html>
+
